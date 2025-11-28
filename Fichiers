@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fichiers Karttapullautin — Download</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:#f7f7f8; color:#111; padding:48px; }
+    .wrap { max-width:540px; margin:0 auto; text-align:center; }
+    h1 { font-size:20px; margin-bottom:18px; }
+    .links { display:flex; flex-direction:column; gap:10px; }
+    a.link { display:block; padding:14px 16px; text-decoration:none; color:#fff; background:#0366d6; border-radius:8px; }
+    a.link:visited { color:#fff; }
+    .muted { margin-top:12px; font-size:13px; color:#444; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Fichiers Karttapullautin</h1>
+
+    <div class="links">
+      <a class="link"
+         href="https://raw.githubusercontent.com/etienneojacques1-boop/Fichiers-Karttapullautin/main/pullauta.ini"
+         target="_blank" rel="noopener noreferrer" download>
+        Download pullauta.ini
+      </a>
+
+      <a class="link"
+         href="https://raw.githubusercontent.com/etienneojacques1-boop/Fichiers-Karttapullautin/main/merge.bat"
+         target="_blank" rel="noopener noreferrer" download>
+        Download merge.bat
+      </a>
+
+      <a class="link"
+         href="https://raw.githubusercontent.com/etienneojacques1-boop/Fichiers-Karttapullautin/main/pullauta.exe"
+         target="_blank" rel="noopener noreferrer" download>
+        Download pullauta.exe
+      </a>
+    </div>
+
+    <p class="muted">These links open the raw files directly (raw.githubusercontent.com) so clicking will download or display the file contents depending on your browser. Tell me which branch to commit this to (or I can create a gh-pages branch for GitHub Pages).</p>
+  </div>
+</body>
+</html>
